@@ -8,7 +8,7 @@
 
 `
 
-After than use it on your page.
+* After than use it on your page.
 
 ```            
             <scv:VerifView                
