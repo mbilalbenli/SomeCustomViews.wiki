@@ -2,4 +2,4 @@ Welcome to the SomeCustomViews wiki!
 
 ## What is SomeCustomViews?
 
-A cross platform plugin (not tested on ios) for some custom views 😁.
+A cross platform plugin (not tested in ios) for some custom views 😁.
